@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Privacy Policy for PairSheet: Before & After PDF (com.oshima.pairsheet) — an offline-first Android before-and-after field photo report app.">
+  <title>Privacy Policy — PairSheet: Before &amp; After PDF</title>
+  <style>
+    /* =====================================================================
+       PairSheet Design Tokens — Editorial / Catalog-Grade Utility Aesthetic
+       Neutrals: Off-white / Deep Charcoal Slate
+       Accents:  Crisp Slate Blue (primary) + Restrained Warm Amber (subtle)
+       Contrast: WCAG AA+ / AAA tuned across both Light and Dark modes
+       ===================================================================== */
+    :root {
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --surface-subtle: #F1F5F9;
+      --text-primary: #0F172A;
+      --text-secondary: #334155;
+      --text-muted: #475569;
+      --border: #E2E8F0;
+      --accent: #1E40AF;
+      --accent-soft: rgba(30, 64, 175, 0.08);
+      --accent-border: rgba(30, 64, 175, 0.24);
+      --amber: #B45309;
+      --amber-soft: rgba(180, 83, 9, 0.08);
+      --amber-border: rgba(180, 83, 9, 0.24);
+      --link: #1D4ED8;
+      --radius-lg: 14px;
+      --radius-md: 10px;
+      --radius-pill: 999px;
+      --max-width: 760px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0F172A;
+        --surface: #1E293B;
+        --surface-subtle: #162032;
+        --text-primary: #F8FAFC;
+        --text-secondary: #CBD5E1;
+        --text-muted: #94A3B8;
+        --border: #334155;
+        --accent: #60A5FA;
+        --accent-soft: rgba(96, 165, 250, 0.12);
+        --accent-border: rgba(96, 165, 250, 0.30);
+        --amber: #F59E0B;
+        --amber-soft: rgba(245, 158, 11, 0.12);
+        --amber-border: rgba(245, 158, 11, 0.28);
+        --link: #93C5FD;
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      font-variant-numeric: tabular-nums;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+
+    header.page-header {
+      margin-bottom: 32px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background-color: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      border-radius: var(--radius-pill);
+    }
+
+    .badge-subtle {
+      display: inline-block;
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      color: var(--amber);
+      background-color: var(--amber-soft);
+      border: 1px solid var(--amber-border);
+      border-radius: var(--radius-pill);
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.7rem, 3.5vw, 2.2rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      color: var(--text-primary);
+    }
+
+    .meta {
+      margin: 0;
+      font-size: 14px;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 18px;
+    }
+
+    .meta code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px;
+      padding: 1px 6px;
+      border-radius: 5px;
+      background-color: var(--surface-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+    }
+
+    .summary-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius-lg);
+      padding: 20px 24px;
+      margin-bottom: 32px;
+    }
+
+    .summary-card h2 {
+      margin: 0 0 12px;
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+    }
+
+    .summary-grid {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px 20px;
+    }
+
+    .summary-grid li {
+      font-size: 14.5px;
+      color: var(--text-secondary);
+      padding-left: 20px;
+      position: relative;
+    }
+
+    .summary-grid li::before {
+      content: "\2713";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    main section {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+
+    main section h2 {
+      margin: 0 0 12px;
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--text-primary);
+    }
+
+    main section p {
+      margin: 0 0 12px;
+      color: var(--text-secondary);
+    }
+
+    main section p:last-child {
+      margin-bottom: 0;
+    }
+
+    main section ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+      color: var(--text-secondary);
+    }
+
+    main section ul:last-child {
+      margin-bottom: 0;
+    }
+
+    main section li {
+      margin-bottom: 8px;
+    }
+
+    main section li:last-child {
+      margin-bottom: 0;
+    }
+
+    strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    code.inline {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      padding: 1px 6px;
+      border-radius: 5px;
+      background-color: var(--surface-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-primary);
+    }
+
+    .note-box {
+      background-color: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--amber);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      margin-top: 12px;
+      font-size: 14.5px;
+      color: var(--text-secondary);
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      opacity: 0.85;
+    }
+
+    .contact-box {
+      background-color: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      margin-top: 12px;
+      font-size: 15px;
+    }
+
+    .contact-box p {
+      margin: 0 0 6px;
+    }
+
+    .contact-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    footer.page-footer {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 13.5px;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px 16px;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 24px 16px 48px;
+      }
+
+      .summary-card,
+      main section {
+        padding: 18px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #FFFFFF;
+        color: #000000;
+      }
+
+      .summary-card,
+      main section {
+        border: 1px solid #CBD5E1;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="page-header">
+      <div class="badge-row">
+        <span class="badge">Privacy Policy</span>
+        <span class="badge-subtle">Local-First Utility</span>
+      </div>
+      <h1>PairSheet: Before &amp; After PDF</h1>
+      <p class="meta">
+        <span>Package: <code>com.oshima.pairsheet</code></span>
+        <span>Effective Date: <strong>December 16, 2026</strong></span>
+      </p>
+    </header>
+
+    <aside class="summary-card" aria-label="Privacy at a glance">
+      <h2>Privacy at a Glance</h2>
+      <ul class="summary-grid">
+        <li>Works offline — no account or cloud required</li>
+        <li>Photos, jobs &amp; signatures stay on your device</li>
+        <li>No developer servers, ads, or analytics SDKs</li>
+        <li>EXIF location metadata stripped on import &amp; capture</li>
+        <li>No location, contacts, or broad storage permissions</li>
+        <li>Free local .pairsheet.zip backup &amp; restore</li>
+      </ul>
+    </aside>
+
+    <main>
+      <section id="overview">
+        <h2>1. Overview</h2>
+        <p>
+          This Privacy Policy explains how <strong>PairSheet: Before &amp; After PDF</strong>
+          (<code class="inline">com.oshima.pairsheet</code>, referred to as &ldquo;PairSheet&rdquo; or &ldquo;the App&rdquo;),
+          published by <strong>BigIsland</strong>, handles information on your Android device.
+        </p>
+        <p>
+          PairSheet is built as an offline-first field photo documentation and PDF report utility.
+          You can capture Before and After photos, add annotations or privacy blur, record signatures,
+          and generate PDF reports without creating an account or connecting to any developer-operated server.
+        </p>
+      </section>
+
+      <section id="data-collection">
+        <h2>2. Local-Only Data Storage &amp; EXIF Metadata Removal</h2>
+        <p>
+          <strong>We do not collect, transmit, sell, or store your photos, customer records, or reports on any developer server.</strong>
+          All job data you create or import in PairSheet is stored locally in private app storage on your Android device, including:
+        </p>
+        <ul>
+          <li>Job titles, customer names, manually entered site addresses, work summaries, and per-pair notes</li>
+          <li>Before and After working-copy photos and thumbnails</li>
+          <li>Non-destructive photo annotations (arrows, circles, text labels, and pixelate blur regions)</li>
+          <li>Customer and technician vector signatures and signer names</li>
+          <li>Your business profile details (company name, contact information, license number, and optional company logo)</li>
+          <li>App preferences and local monthly export counter state</li>
+        </ul>
+        <p>
+          This information is stored on-device using Android&rsquo;s local database (SQLite / Room),
+          preferences storage (DataStore), and app-private directories.
+        </p>
+        <div class="note-box">
+          <strong>EXIF Metadata Stripping:</strong> When PairSheet saves working copies of photos captured with
+          the camera or imported from your gallery, camera and location EXIF metadata (such as GPS coordinates)
+          are stripped from the saved working copy and are not embedded in generated PDFs.
+        </div>
+      </section>
+
+      <section id="no-ads-analytics">
+        <h2>3. No Ads, No Accounts &amp; No Developer Analytics SDKs</h2>
+        <p>
+          PairSheet requires <strong>no user account or login</strong>, displays <strong>no advertisements</strong>,
+          and integrates <strong>no third-party advertising networks or developer-operated analytics,
+          crash-reporting, or user-tracking SDKs</strong>.
+        </p>
+        <p>
+          Optional in-app purchases use the <strong>Google Play Billing</strong> library and the Google Play
+          services components it relies on. Those Google components operate under the
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>;
+          PairSheet itself never transmits your photos, job details, signatures, or PDFs off your device.
+        </p>
+      </section>
+
+      <section id="permissions">
+        <h2>4. Device Permissions &amp; File Access</h2>
+        <ul>
+          <li>
+            <strong>Camera (<code class="inline">android.permission.CAMERA</code>) — Optional:</strong>
+            Used strictly when you choose to take Before and After job photos inside PairSheet (including the
+            semi-transparent Before ghost overlay). Camera access is optional — you can still create jobs,
+            import existing photos via Android&rsquo;s Photo Picker, annotate, sign, and generate PDFs without
+            granting camera permission.
+          </li>
+          <li>
+            <strong>Android Photo Picker &amp; Storage Access Framework (SAF):</strong>
+            When importing photos, saving PDF reports, or creating/restoring local
+            <code class="inline">.pairsheet.zip</code> backups, PairSheet accesses <strong>only the specific
+            photos or files you explicitly select</strong> through Android&rsquo;s system pickers.
+          </li>
+          <li>
+            <strong>Permissions We Do Not Request:</strong>
+            PairSheet does <strong>not</strong> request location permissions
+            (<code class="inline">ACCESS_FINE_LOCATION</code>, <code class="inline">ACCESS_COARSE_LOCATION</code>,
+            or <code class="inline">ACCESS_MEDIA_LOCATION</code>), contacts permissions, or broad external
+            storage/media permissions (<code class="inline">READ_MEDIA_IMAGES</code>,
+            <code class="inline">READ_EXTERNAL_STORAGE</code>, <code class="inline">WRITE_EXTERNAL_STORAGE</code>).
+          </li>
+          <li>
+            <strong>Google Play Billing (<code class="inline">com.android.vending.BILLING</code>):</strong>
+            Used to start optional Pro purchases, verify entitlements, and restore purchases through Google Play.
+          </li>
+          <li>
+            <strong>Network Access (<code class="inline">android.permission.INTERNET</code>, <code class="inline">android.permission.ACCESS_NETWORK_STATE</code>):</strong>
+            Used by the Google Play Billing library (and the Google Play services components it relies on) to
+            process optional Pro purchases, verify entitlements, and restore purchases. PairSheet itself never
+            uploads your photos, job records, signatures, logos, or PDFs to any developer server.
+          </li>
+        </ul>
+      </section>
+
+      <section id="sharing">
+        <h2>5. User-Initiated Exports &amp; Sharing</h2>
+        <p>
+          PairSheet generates PDF reports and <code class="inline">.pairsheet.zip</code> backup archives
+          entirely on your device. External sharing happens <strong>only when you explicitly tap Share or Save</strong>:
+        </p>
+        <ul>
+          <li><strong>Share PDF:</strong> PairSheet writes the exported PDF as a temporary file in app-private cache (<code class="inline">cacheDir/exports</code>) and hands it to the app you choose (such as email, messaging, or cloud storage) via Android&rsquo;s <code class="inline">FileProvider</code> with temporary read-only access.</li>
+          <li><strong>Save to Device / Backup:</strong> Android saves the PDF or <code class="inline">.pairsheet.zip</code> file to the folder or cloud drive you select in the system file picker.</li>
+        </ul>
+        <p>
+          Once you share or save a file to another app or cloud service, that file is governed by the privacy
+          policy of the receiving app or service.
+        </p>
+      </section>
+
+      <section id="in-app-purchases">
+        <h2>6. In-App Purchases (Google Play Billing)</h2>
+        <p>
+          PairSheet offers optional Pro upgrades — an auto-renewing <strong>Yearly subscription</strong>
+          (which you can manage or cancel anytime in Google Play) or a <strong>One-time unlock</strong> —
+          processed exclusively through <strong>Google Play Billing</strong>.
+        </p>
+        <ul>
+          <li>All payment details, billing transactions, taxes, receipts, and purchase history are processed and managed directly by Google.</li>
+          <li>The App queries Google Play to verify purchases and restore Pro status; this requires a network connection. We do not receive payment card details or purchase tokens on any server.</li>
+          <li>To ensure Pro features continue working reliably offline in basements, mechanical rooms, or remote job sites, PairSheet caches your Pro entitlement status locally on your device.</li>
+        </ul>
+        <p>
+          For details on how Google handles billing and purchase data, please review the
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+        </p>
+      </section>
+
+      <section id="retention-deletion">
+        <h2>7. Data Retention, Backups &amp; Deletion</h2>
+        <p>
+          Because PairSheet stores your job data locally on your device, you have full control over retention,
+          backup, and deletion:
+        </p>
+        <ul>
+          <li><strong>Android Auto Backup Disabled:</strong> Android&rsquo;s automatic cloud backup is intentionally disabled (<code class="inline">allowBackup=&quot;false&quot;</code>) so job databases are never backed up without their associated photos.</li>
+          <li><strong>Free Local ZIP Backups:</strong> You can export and restore all jobs, photos, and profile settings at any time for free using <code class="inline">.pairsheet.zip</code> files saved to a destination you choose via Android&rsquo;s system file picker.</li>
+          <li><strong>Delete In-App:</strong> Delete individual photos, pairs, or entire jobs directly inside PairSheet at any time.</li>
+          <li><strong>Permanent Erasure:</strong> Clear the App&rsquo;s storage via Android System Settings or uninstall PairSheet to permanently erase all local databases, working-copy photos, signatures, logos, and preferences. Any exported PDFs or backup ZIP files you saved outside the App remain under your control and can be deleted through your file manager or cloud provider.</li>
+        </ul>
+        <p>
+          <strong>Privacy Rights (GDPR, CCPA &amp; Similar Laws):</strong> Because PairSheet does not collect or
+          store your personal data on any developer server, we hold no server-side personal information to
+          access, export, or delete — you already hold and control all of your data directly on your device.
+        </p>
+      </section>
+
+      <section id="timestamps">
+        <h2>8. Photo Timestamps Notice</h2>
+        <p>
+          Optional photo timestamps (controlled via <strong>Show photo date and time</strong> in Settings) are
+          printed as captions under each photo rather than stamped over the image. They reflect your device
+          clock at the time of capture (or the file&rsquo;s EXIF date / an <code class="inline">Imported</code>
+          timestamp for photos imported from your gallery) and are intended for routine field documentation and
+          work records.
+        </p>
+      </section>
+
+      <section id="children">
+        <h2>9. Children&rsquo;s Privacy</h2>
+        <p>
+          PairSheet is a business and field-service documentation utility intended for adults and workplace use.
+          It is not directed to children under 13 (or the applicable age of digital consent in your
+          jurisdiction), and we do not knowingly collect personal information from children.
+        </p>
+      </section>
+
+      <section id="changes">
+        <h2>10. Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time to reflect app improvements or legal requirements.
+          Any updates will be posted on this page with a revised Effective Date.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2>11. Contact Us</h2>
+        <p>
+          If you have any questions about this Privacy Policy or how PairSheet handles data on your device,
+          please contact us:
+        </p>
+        <div class="contact-box">
+          <p><strong>Developer:</strong> BigIsland</p>
+          <p><strong>App:</strong> PairSheet: Before &amp; After PDF (<code class="inline">com.oshima.pairsheet</code>)</p>
+          <p><strong>Support Email:</strong> <a href="mailto:kengo-oshima-ai@muse.ai">kengo-oshima-ai@muse.ai</a></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <span>PairSheet: Before &amp; After PDF (<code class="inline">com.oshima.pairsheet</code>)</span>
+      <span>Effective Date: December 16, 2026</span>
+    </footer>
+  </div>
+</body>
+</html>

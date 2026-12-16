@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Terms of Use for PairSheet: Before & After PDF (com.oshima.pairsheet) — an offline-first Android before-and-after field photo report app.">
+  <title>Terms of Use — PairSheet: Before &amp; After PDF</title>
+  <style>
+    /* =====================================================================
+       PairSheet Design Tokens — Editorial / Catalog-Grade Utility Aesthetic
+       Neutrals: Off-white / Deep Charcoal Slate
+       Accents:  Crisp Slate Blue (primary) + Restrained Warm Amber (subtle)
+       Contrast: WCAG AA+ / AAA tuned across both Light and Dark modes
+       ===================================================================== */
+    :root {
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --surface-subtle: #F1F5F9;
+      --text-primary: #0F172A;
+      --text-secondary: #334155;
+      --text-muted: #475569;
+      --border: #E2E8F0;
+      --accent: #1E40AF;
+      --accent-soft: rgba(30, 64, 175, 0.08);
+      --accent-border: rgba(30, 64, 175, 0.24);
+      --amber: #B45309;
+      --amber-soft: rgba(180, 83, 9, 0.08);
+      --amber-border: rgba(180, 83, 9, 0.24);
+      --link: #1D4ED8;
+      --radius-lg: 14px;
+      --radius-md: 10px;
+      --radius-pill: 999px;
+      --max-width: 760px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0F172A;
+        --surface: #1E293B;
+        --surface-subtle: #162032;
+        --text-primary: #F8FAFC;
+        --text-secondary: #CBD5E1;
+        --text-muted: #94A3B8;
+        --border: #334155;
+        --accent: #60A5FA;
+        --accent-soft: rgba(96, 165, 250, 0.12);
+        --accent-border: rgba(96, 165, 250, 0.30);
+        --amber: #F59E0B;
+        --amber-soft: rgba(245, 158, 11, 0.12);
+        --amber-border: rgba(245, 158, 11, 0.28);
+        --link: #93C5FD;
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      font-variant-numeric: tabular-nums;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+
+    header.page-header {
+      margin-bottom: 32px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background-color: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      border-radius: var(--radius-pill);
+    }
+
+    .badge-subtle {
+      display: inline-block;
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      color: var(--amber);
+      background-color: var(--amber-soft);
+      border: 1px solid var(--amber-border);
+      border-radius: var(--radius-pill);
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.7rem, 3.5vw, 2.2rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      color: var(--text-primary);
+    }
+
+    .meta {
+      margin: 0;
+      font-size: 14px;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 18px;
+    }
+
+    .meta code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px;
+      padding: 1px 6px;
+      border-radius: 5px;
+      background-color: var(--surface-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+    }
+
+    .summary-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius-lg);
+      padding: 20px 24px;
+      margin-bottom: 32px;
+    }
+
+    .summary-card h2 {
+      margin: 0 0 12px;
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+    }
+
+    .summary-grid {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px 20px;
+    }
+
+    .summary-grid li {
+      font-size: 14.5px;
+      color: var(--text-secondary);
+      padding-left: 20px;
+      position: relative;
+    }
+
+    .summary-grid li::before {
+      content: "\2713";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    main section {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+
+    main section h2 {
+      margin: 0 0 12px;
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--text-primary);
+    }
+
+    main section p {
+      margin: 0 0 12px;
+      color: var(--text-secondary);
+    }
+
+    main section p:last-child {
+      margin-bottom: 0;
+    }
+
+    main section ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+      color: var(--text-secondary);
+    }
+
+    main section ul:last-child {
+      margin-bottom: 0;
+    }
+
+    main section li {
+      margin-bottom: 8px;
+    }
+
+    main section li:last-child {
+      margin-bottom: 0;
+    }
+
+    strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    code.inline {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      padding: 1px 6px;
+      border-radius: 5px;
+      background-color: var(--surface-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-primary);
+    }
+
+    .note-box {
+      background-color: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--amber);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      margin-top: 12px;
+      font-size: 14.5px;
+      color: var(--text-secondary);
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      opacity: 0.85;
+    }
+
+    .contact-box {
+      background-color: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      margin-top: 12px;
+      font-size: 15px;
+    }
+
+    .contact-box p {
+      margin: 0 0 6px;
+    }
+
+    .contact-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    footer.page-footer {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 13.5px;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px 16px;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 24px 16px 48px;
+      }
+
+      .summary-card,
+      main section {
+        padding: 18px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #FFFFFF;
+        color: #000000;
+      }
+
+      .summary-card,
+      main section {
+        border: 1px solid #CBD5E1;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="page-header">
+      <div class="badge-row">
+        <span class="badge">Terms of Use</span>
+        <span class="badge-subtle">Local-First Utility</span>
+      </div>
+      <h1>PairSheet: Before &amp; After PDF</h1>
+      <p class="meta">
+        <span>Package: <code>com.oshima.pairsheet</code></span>
+        <span>Effective Date: <strong>December 16, 2026</strong></span>
+      </p>
+    </header>
+
+    <aside class="summary-card" aria-label="Terms at a glance">
+      <h2>Terms at a Glance</h2>
+      <ul class="summary-grid">
+        <li>Personal and commercial field-report use permitted</li>
+        <li>Free tier includes 3 shared/saved PDFs per month</li>
+        <li>Optional Pro upgrades billed solely via Google Play</li>
+        <li>Subscriptions renew automatically until cancelled in Google Play</li>
+        <li>You own your jobs &amp; photos; back up locally with .pairsheet.zip</li>
+        <li>Routine documentation tool — not forensic or notarized proof</li>
+      </ul>
+    </aside>
+
+    <main>
+      <section id="acceptance">
+        <h2>1. Acceptance of Terms</h2>
+        <p>
+          These Terms of Use (&ldquo;Terms&rdquo;) govern your use of
+          <strong>PairSheet: Before &amp; After PDF</strong> (<code class="inline">com.oshima.pairsheet</code>,
+          referred to as &ldquo;PairSheet&rdquo; or &ldquo;the App&rdquo;), published by
+          <strong>BigIsland</strong> (&ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;).
+        </p>
+        <p>
+          By downloading, installing, or using PairSheet, you agree to these Terms as well as the
+          <a href="https://play.google.com/intl/en_us/about/play-terms/" target="_blank" rel="noopener noreferrer">Google Play Terms of Service</a>.
+          If you do not agree to these Terms, do not install or use the App.
+        </p>
+      </section>
+
+      <section id="license">
+        <h2>2. License &amp; Permitted Use</h2>
+        <p>
+          Subject to your compliance with these Terms, we grant you a limited, non-exclusive,
+          non-transferable, revocable license to install and use PairSheet on Android devices you own
+          or control for both personal and commercial field-documentation purposes (such as service,
+          maintenance, inspection, repair, cleaning, or property turnover reports).
+        </p>
+        <p>You agree not to:</p>
+        <ul>
+          <li>Copy, modify, decompile, reverse engineer, or attempt to extract the source code of the App, except where permitted by applicable law;</li>
+          <li>Redistribute, sublicense, rent, lease, or resell the App itself;</li>
+          <li>Bypass or tamper with Google Play Billing or entitlement checks;</li>
+          <li>Use the App in any way that violates applicable laws, third-party privacy rights, or property/photography permissions.</li>
+        </ul>
+      </section>
+
+      <section id="free-and-pro">
+        <h2>3. Free Features, Pro Upgrades &amp; Google Play Billing</h2>
+        <p>
+          PairSheet offers core functionality for free, alongside optional paid Pro upgrades processed
+          exclusively through <strong>Google Play Billing</strong>:
+        </p>
+        <ul>
+          <li>
+            <strong>Free Plan:</strong> Local jobs (up to 50 before/after pairs per job), unlimited on-device PDF previews, free
+            local <code class="inline">.pairsheet.zip</code> backup and restore, and up to
+            <strong>3 shared or saved PDF reports per calendar month</strong> (re-exporting the same
+            job within the same calendar month does not consume an additional export; exported PDFs on
+            the free plan include a subtle <code class="inline">Created with PairSheet</code> footer).
+          </li>
+          <li>
+            <strong>Pro Upgrades:</strong> Optional Pro access (unlimited PDF reports, your company
+            logo, and no footer on exported PDFs) is available as either an auto-renewing
+            <strong>Yearly subscription</strong> or a <strong>One-time unlock</strong> (non-consumable
+            in-app purchase). If a purchase is refunded, expires, or is otherwise no longer valid in
+            Google Play, Pro features end and the Free Plan applies. Prices and local currency taxes are shown clearly in Google Play before
+            you confirm any purchase.
+          </li>
+          <li>
+            <strong>Auto-Renewal &amp; Cancellation:</strong> If you choose the Yearly subscription, it
+            renews automatically at the end of each billing period unless you cancel in Google Play
+            before the renewal date. You can view, manage, or cancel your subscription at any time in
+            <strong>Google Play &rarr; Payments &amp; subscriptions &rarr; Subscriptions</strong>.
+            Uninstalling the App does not cancel an active subscription.
+          </li>
+          <li>
+            <strong>Switching Between Yearly and One-Time Unlock:</strong> Purchasing the One-time
+            unlock does not automatically cancel an existing Google Play subscription; if you switch
+            plans, please cancel your Yearly subscription in Google Play to avoid future renewals.
+          </li>
+          <li>
+            <strong>Billing &amp; Refunds:</strong> All billing, receipts, and refund requests are
+            managed by Google Play under the
+            <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener noreferrer">Google Play Refund Policy</a>
+            and any mandatory refund rights under your local consumer law.
+          </li>
+        </ul>
+      </section>
+
+      <section id="data-and-backups">
+        <h2>4. Your Content, Local Storage &amp; Backups</h2>
+        <p>
+          You retain full ownership of all photos, job details, annotations, signatures, company logos,
+          and PDF reports you create in PairSheet.
+        </p>
+        <p>
+          PairSheet is an offline-first utility with no developer cloud servers. Android automatic cloud
+          backup is intentionally disabled (<code class="inline">allowBackup=&quot;false&quot;</code>)
+          so job databases are not separated from their local photo files.
+        </p>
+        <div class="note-box">
+          <strong>Backup Responsibility:</strong> Because we never store copies of your jobs or photos,
+          we cannot recover data lost due to device damage, loss, theft, factory reset, OS failure, or
+          app uninstallation. You are solely responsible for creating regular backups using the free
+          <code class="inline">.pairsheet.zip</code> Backup &amp; Restore feature in Settings and saving
+          important PDFs to your preferred storage.
+        </div>
+      </section>
+
+      <section id="field-documentation">
+        <h2>5. Field Documentation, Timestamps &amp; Signatures Notice</h2>
+        <p>
+          PairSheet is designed for routine field service documentation and client communication.
+          Before sharing any report, you are responsible for reviewing its contents and complying with
+          applicable workplace, contractual, and privacy requirements:
+        </p>
+        <ul>
+          <li>
+            <strong>Not Forensic or Notarized Proof:</strong> Optional photo timestamps reflect your
+            device&rsquo;s system clock at capture (or gallery file metadata / import time). PairSheet
+            does not cryptographically sign, notarize, or GPS-certify photos or PDFs, and reports are
+            not guaranteed to meet forensic, evidentiary, or regulatory audit standards.
+          </li>
+          <li>
+            <strong>Visual Signatures:</strong> Customer and technician signature boxes capture visual
+            acknowledgment drawings embedded into your PDF. They are not certified digital signatures
+            under electronic signature statutes (such as eIDAS qualified signatures or regulated
+            notarization laws).
+          </li>
+          <li>
+            <strong>Consent &amp; Privacy Redaction:</strong> You are solely responsible for obtaining
+            permission to photograph people, residences, vehicles, or private sites, and for applying
+            blur or removing sensitive information (such as faces, license plates, or access codes)
+            before sharing exported PDFs.
+          </li>
+        </ul>
+      </section>
+
+      <section id="privacy">
+        <h2>6. Privacy</h2>
+        <p>
+          Our handling of on-device data, permissions, EXIF stripping, and Google Play Billing is
+          described in the <a href="./privacy-policy.html">PairSheet Privacy Policy</a>, which is
+          incorporated into these Terms by reference.
+        </p>
+      </section>
+
+      <section id="warranties">
+        <h2>7. Disclaimer of Warranties</h2>
+        <p>
+          To the maximum extent permitted by applicable law, PairSheet is provided on an
+          <strong>&ldquo;AS IS&rdquo;</strong> and <strong>&ldquo;AS AVAILABLE&rdquo;</strong> basis,
+          without warranties of any kind, whether express, implied, or statutory, including implied
+          warranties of merchantability, fitness for a particular purpose, accuracy, or non-infringement.
+          We do not warrant that the App will operate uninterrupted, error-free, or compatible with
+          every Android device, camera module, or third-party PDF viewer.
+        </p>
+      </section>
+
+      <section id="liability">
+        <h2>8. Limitation of Liability</h2>
+        <p>
+          To the maximum extent permitted by applicable law, in no event shall
+          <strong>BigIsland</strong> be liable for any indirect, incidental, special,
+          consequential, or punitive damages, or any loss of profits, revenue, business opportunities,
+          client claims, or data arising out of or related to your use of (or inability to use)
+          PairSheet, even if advised of the possibility of such damages.
+        </p>
+        <p>
+          To the maximum extent permitted by applicable law, our total cumulative liability for any
+          claim arising out of or relating to the App or these Terms will not exceed the amount you
+          actually paid to us through Google Play for the App during the twelve (12) months preceding
+          the event giving rise to the claim. Nothing in these Terms excludes or limits liability that
+          cannot lawfully be excluded or limited under applicable consumer protection laws.
+        </p>
+      </section>
+
+      <section id="changes">
+        <h2>9. Changes to the App or These Terms</h2>
+        <p>
+          We may update PairSheet or these Terms from time to time to reflect feature improvements,
+          Google Play requirements, or legal changes. Updated Terms will be posted on this page with a
+          revised Effective Date. Continued use of the App after updated Terms take effect constitutes
+          your acceptance of the revised Terms.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2>10. Contact Us</h2>
+        <p>
+          If you have any questions about these Terms of Use, please contact us:
+        </p>
+        <div class="contact-box">
+          <p><strong>Developer:</strong> BigIsland</p>
+          <p><strong>App:</strong> PairSheet: Before &amp; After PDF (<code class="inline">com.oshima.pairsheet</code>)</p>
+          <p><strong>Support Email:</strong> <a href="mailto:kengo-oshima-ai@muse.ai">kengo-oshima-ai@muse.ai</a></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <span>PairSheet: Before &amp; After PDF (<code class="inline">com.oshima.pairsheet</code>)</span>
+      <span><a href="./privacy-policy.html">Privacy Policy</a> &middot; Effective Date: December 16, 2026</span>
+    </footer>
+  </div>
+</body>
+</html>
