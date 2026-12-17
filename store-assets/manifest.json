@@ -1,0 +1,23 @@
+{
+  "app": "pairsheet",
+  "repo": "kengo-oshima/pairsheet",
+  "files": [
+    { "path": "store-assets/store-listing-en-ja.md", "bytes": 12980, "sha256": "e258b13acc24869eb722df26fd43f64df4084d4bc732c57db71d4281fad7fa88", "raw_url": "https://raw.githubusercontent.com/kengo-oshima/pairsheet/main/store-assets/store-listing-en-ja.md" },
+    { "path": "store-assets/feature-graphic-en.png", "bytes": 136878, "sha256": "8f41f39540b380b584bdb113ad845f5e03b1b7ceca18c94649d3d7609db7d9d5", "raw_url": "https://raw.githubusercontent.com/kengo-oshima/pairsheet/main/store-assets/feature-graphic-en.png" },
+    { "path": "store-assets/feature-graphic-ja.png", "bytes": 148836, "sha256": "7f0a29c1fb546bd4918b588e339de4f44f36bf73dca5c628154efbb4a8bfb487", "raw_url": "https://raw.githubusercontent.com/kengo-oshima/pairsheet/main/store-assets/feature-graphic-ja.png" },
+    { "path": "store-assets/screenshots/en/01.png", "bytes": 790716, "sha256": "ff2223d210cf2b339839f017cb6416ca589f004a42b1b7ed0bc56c13b52f9daf", "raw_url": "https://raw.githubusercontent.com/kengo-oshima/pairsheet/main/store-assets/screenshots/en/01.png" },
+    { "path": "store-assets/screenshots/en/02.png", "bytes": 423266, "sha256": "f2714f36a1f382fc95075d026182512634626914cc4a09874262e5f8821b5391", "raw_url": "https://raw.githubusercontent.com/kengo-oshima/pairsheet/main/store-assets/screenshots/en/02.png" },
+    { "path": "store-assets/screenshots/en/03.png", "bytes": 612342, "sha256": "82b460505d825336801d8094993e6e48d6097188982cbd157c0779735e3a8d40", "raw_url": "https://raw.githubusercontent.com/kengo-oshima/pairsheet/main/store-assets/screenshots/en/03.png" },
+    { "path": "store-assets/screenshots/en/04.png", "bytes": 245314, "sha256": "d9d6467b9b76100856a5f5ad1853531c78abbab3c4c57b451ae73f1c301cd2e8", "raw_url": "https://raw.githubusercontent.com/kengo-oshima/pairsheet/main/store-assets/screenshots/en/04.png" },
+    { "path": "store-assets/screenshots/en/05.png", "bytes": 276058, "sha256": "e5f524f52e5d14935a2bbd4814978a82bed8c3154b8ddaa66e23580f7517d45d", "raw_url": "https://raw.githubusercontent.com/kengo-oshima/pairsheet/main/store-assets/screenshots/en/05.png" },
+    { "path": "store-assets/screenshots/en/06.png", "bytes": 507808, "sha256": "3f50d413f42e49f2fc095ce3a9b11d1cc08c9aa7cde512d1ab623eb3662e91ef", "raw_url": "https://raw.githubusercontent.com/kengo-oshima/pairsheet/main/store-assets/screenshots/en/06.png" },
+    { "path": "store-assets/screenshots/en/07.png", "bytes": 351114, "sha256": "b6b09921adbc23e061284ea7a11bb83dbbe5cfc5039fde51623b675dd600d41d", "raw_url": "https://raw.githubusercontent.com/kengo-oshima/pairsheet/main/store-assets/screenshots/en/07.png" },
+    { "path": "store-assets/screenshots/ja/01.png", "bytes": 804152, "sha256": "5199bf8ba145b17256434bf74957b59e06ba2ba9503460df6919c7bcbcd47284", "raw_url": "https://raw.githubusercontent.com/kengo-oshima/pairsheet/main/store-assets/screenshots/ja/01.png" },
+    { "path": "store-assets/screenshots/ja/02.png", "bytes": 434447, "sha256": "7ff33545c83429a53802596ae6b472b7a990eba8c7090ad516ca0fc193d5d857", "raw_url": "https://raw.githubusercontent.com/kengo-oshima/pairsheet/main/store-assets/screenshots/ja/02.png" },
+    { "path": "store-assets/screenshots/ja/03.png", "bytes": 626688, "sha256": "82c9abf9ac4114a66315d0e7984c91c2d1a28d021127fae430cbb85b4a4ba90b", "raw_url": "https://raw.githubusercontent.com/kengo-oshima/pairsheet/main/store-assets/screenshots/ja/03.png" },
+    { "path": "store-assets/screenshots/ja/04.png", "bytes": 258254, "sha256": "6f3325bd26887c6b711f852d2b647a7102abb999a5433441ef6ce14943c8d880", "raw_url": "https://raw.githubusercontent.com/kengo-oshima/pairsheet/main/store-assets/screenshots/ja/04.png" },
+    { "path": "store-assets/screenshots/ja/05.png", "bytes": 291170, "sha256": "d15c85c5599528d880a7acac80edc291132b1ca23d3b649f629d53d8d9c88b36", "raw_url": "https://raw.githubusercontent.com/kengo-oshima/pairsheet/main/store-assets/screenshots/ja/05.png" },
+    { "path": "store-assets/screenshots/ja/06.png", "bytes": 523816, "sha256": "f047d40d50b44ff215712f1cb9b22c9449e7b76ce97fc8abacf98a218dbb72c7", "raw_url": "https://raw.githubusercontent.com/kengo-oshima/pairsheet/main/store-assets/screenshots/ja/06.png" },
+    { "path": "store-assets/screenshots/ja/07.png", "bytes": 364787, "sha256": "0811ba3be2606fd7ee82521184cc9f0d26ecbf4a3338a593df72d2df43fdd243", "raw_url": "https://raw.githubusercontent.com/kengo-oshima/pairsheet/main/store-assets/screenshots/ja/07.png" }
+  ]
+}
